@@ -3,5 +3,4 @@ un bloque plsql es la estructura basica de un programa en oracle pl sql. para po
 ***
 
 
-> create table hola(id integer, nombre varchar2(20));
-> 
+`create table hola(id integer, nombre varchar2(20));` 
